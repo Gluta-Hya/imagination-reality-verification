@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Verification code for: Notes Toward Measuring How Well Imagination Fits Reality"
+authors:
+  - family-names: Inandra
+    given-names: Athaillah Farrel
+    orcid: "https://orcid.org/0009-0005-5729-5457"
+    affiliation: "Universitas Pelita Harapan"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT

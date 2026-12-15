@@ -1,0 +1,96 @@
+=== 1. Repeated binary symmetric channel ===
+OK    eps_n = (1-(1-2eps)^n)/2                                   theory= 0.33616  sim= 0.33614  
+OK    E[XY] = (1-2eps)^n for non-uniform input                   theory= 0.32768  sim= 0.32772  
+OK    heterogeneous steps: E[XY] = prod(1-2eps_i)                theory= 0.34474  sim= 0.34347  
+OK    uniform input: MI = 1 - Hb(eps_n) bits                     theory= 0.07890  sim= 0.07859  
+OK    MI increasing in rho on [0,1]                              checked on 201-point grid
+OK    d_ef = log rho / log(1-2eps) recovers d                    theory= 6.00000  sim= 6.00000  
+=== 2. Information inequalities on random discrete distributions ===
+OK    DPI MI(X;Z) <= MI(X;Y) for X->Y->Z                         violations 0/2000
+OK    reversed chain MI(Z;X) <= MI(Z;Y)                          violations 0/2000
+OK    Gibbs MI >= 0                                              violations 0/2000
+=== 3. Copying model ===
+OK    marginal Pr[V=0] stays p_0                                 theory= 0.50000  sim= 0.49998  
+OK    P_ulang = kappa + (1-kappa) sum p^2                        theory= 0.62800  sim= 0.62822  
+OK    S_0(0) = (1-kappa)(1-p_0)                                  theory= 0.30000  sim= 0.29991  
+OK    S_0(1) = (1-kappa)(1-p_1)                                  theory= 0.42000  sim= 0.41976  
+OK    S_0(2) = (1-kappa)(1-p_2)                                  theory= 0.48000  sim= 0.47947  
+OK    mean S_0 = (1-kappa)(1-sum p^2)                            theory= 0.37200  sim= 0.37178  
+OK    moment estimator of kappa                                  theory= 0.40000  sim= 0.40038  
+OK    n_ef = 1 + (n_V-1)(1-kappa) = E[# fresh renders]           theory= 6.40000  sim= 6.40026  
+OK    Var(p_hat_0) exact finite-n_V formula                      theory= 0.05278  sim= 0.05277  
+      n_V=10, kappa=0.4: n_ef=6.400, variance-equivalent size=4.737, asymptotic n_V(1-k)/(1+k)=4.286
+OK    variance-equivalent size <= n_ef                           4.737 <= 6.400
+OK    plug-in entropy bias is negative (iid)                     bias=-0.01735 (second-order approx -0.01667)
+OK    bias ratio copying/iid ~ (1+k)/(1-k)                       theory= 2.33333  sim= 2.24323  second-order approximation; finite-n deviation expected
+OK    permutation test size <= alpha under iid                   rejection rate 0.021 at alpha=0.05 (1000 datasets)
+      power of the order test at kappa=0.5, n_V=30: 0.926
+OK    E[delta_H] = 0 under the null (equal halves)               theory= 0.00000  sim=-0.00154  
+=== 4. Entropy bounds, Hamming metric, fragility decomposition ===
+OK    0 <= H <= log K                                            5000 random distributions
+OK    weighted Hamming triangle inequality                       20000 random triples
+OK    Rapuh = sum_k pi_k Rapuh^(k)                               2000 random attribute structures
+=== 5. Vertex theorem for accuracy over mixtures ===
+OK    mixture accuracy stays within [min_j, max_j]               3000 random instances x 200 mixtures
+=== 6. Fidelity balance ===
+OK    exponential, full recovery: c rho/(c+lam(1-c))             theory= 0.50000  sim= 0.50017  
+OK    power law, full recovery: rho c Li_b(1-c)/(1-c)            theory= 0.39554  sim= 0.39563  
+OK    exponential, partial (mu=0.5): c mu rho/(c mu+lam(1-c mu)) theory= 0.34043  sim= 0.34053  
+OK    long gaps (c=0.001, mu=0.3): no underflow NaN              theory= 0.00160  sim= 0.00159  NaN count 0
+OK    renewal-reward, J~U{1..9}: rho E[f(J)]/E[J]                theory= 0.42051  sim= 0.42061  
+OK    power-law F_bar nondecreasing in c                         99-point grid, b=0.7
+OK    F_bar -> 0 as c -> 0 (b=0.3, slow decay)                   values 0.2553, 0.0655, 0.0165, 0.0041
+OK    F_bar <= rho                                               grid
+OK    regular >= random (geometric)                              regular 0.4451 vs random 0.3956
+OK    regular >= random (uniform{1..9})                          regular 0.4451 vs random 0.4204
+OK    regular >= random (two-point{1,9})                         regular 0.4451 vs random 0.3815
+OK    regular >= random (1+Poisson(4))                           regular 0.4451 vs random 0.4323
+OK    Jensen on interpolated f for random nonincreasing phi      2000 random phi and gap laws
+=== 7. Bayesian agent and update efficiency ===
+OK    log-odds update equals Bayes formula                       theory= 0.36842  sim= 0.36842  
+OK    probability-matching agent: Omega = 1                      theory= 1.00000  sim= 0.99962  
+OK    with copying kappa=0.3: Omega_kappa = 1                    theory= 1.00000  sim= 0.99963  
+OK    multi-answer Omega(0) = 1                                  theory= 1.00000  sim= 0.99943  
+OK    MAP agent without evidence: S_0 = 0                        theory= 0.00000  sim= 0.00000  
+OK    r_hat = (n_benar+1)/(n_lapor+2), n_benar=0, n_lapor=6      theory= 0.12500  sim= 0.12426  
+OK    r_hat = (n_benar+1)/(n_lapor+2), n_benar=4, n_lapor=6      theory= 0.62500  sim= 0.62515  
+OK    r_hat = (n_benar+1)/(n_lapor+2), n_benar=6, n_lapor=6      theory= 0.87500  sim= 0.87565  
+=== 8. Chained reproduction ===
+OK    OLS slope -> gamma (gamma=0.6)                             theory= 0.60000  sim= 0.60236  
+OK    intercept/(1-slope) -> m (gamma=0.6)                       theory= 10.00000  sim= 10.00280  
+OK    OLS slope -> gamma (gamma=-0.4)                            theory=-0.40000  sim=-0.40078  
+OK    intercept/(1-slope) -> m (gamma=-0.4)                      theory= 5.00000  sim= 5.00111  
+OK    OLS slope -> gamma (gamma=0.9)                             theory= 0.90000  sim= 0.89990  
+OK    intercept/(1-slope) -> m (gamma=0.9)                       theory=-2.00000  sim=-1.99773  
+OK    E[Z_t]-z* = gamma^t (Z_0-m) + (m-z*)                       t = 1..12, 200000 chains
+=== 9. Stage-wise variance decomposition ===
+OK    sigma2_sim = Var_2 - Var_1 (non-Gaussian errors)           theory= 0.49000  sim= 0.49096  
+OK    sigma2_ren = Var_3 - Var_2                                 theory= 0.25000  sim= 0.24874  
+=== 10. Identification of mu and rho, attenuation ===
+OK    mu = 1 - slope                                             theory= 0.60000  sim= 0.60003  
+OK    rho = intercept / mu                                       theory= 0.85000  sim= 0.84995  
+OK    attenuated slope = true slope x reliability                theory= 0.28118  sim= 0.28081  
+OK    corrected mu from test-retest reliability                  theory= 0.60000  sim= 0.59977  
+OK    corrected rho                                              theory= 0.85000  sim= 0.84980  
+=== 11. Randomisation theorem and within-subject design ===
+OK    cancellation example: MI(V;R_x) = 0                        theory= 0.00000  sim= 0.00000  
+OK    cancellation example: MI(V;R_x|I_0) = (1-Hb(0.1)) ln 2 nats theory= 0.36806  sim= 0.36806  
+OK    MI(V;R_x) <= MI(V;R_x|I_0) when R_x indep. I_0             violations 0/3000 (exact)
+OK    within-subject: MI(V;R_x|P) = MI(V;R_x|I_0)                mismatches 0/1000 (exact)
+=== 12. Discriminability, net sensitivity, three-way decision ===
+OK    law of total variance: Var = between + within              theory= 2.52018  sim= 2.52018  
+OK    -S_0/(1-S_0) <= Psi <= 1                                   10000 random pairs
+OK    three-way decision: no clash with max-defined bound        clashes 0/20000
+=== 13. Multiplicativity of fidelity across stages ===
+OK    linear channels, independent non-Gaussian noise: product rule theory=-0.57230  sim=-0.57299  
+OK    binary symmetric cascade: product rule                     theory= 0.47968  sim= 0.47959  
+=== 14. Echo signature under rehearsal without feedback ===
+OK    render entropy falls during rehearsal                      H: 0.971 -> 0.857 bits
+OK    fidelity does not rise (martingale)                        theory= 0.20000  sim= 0.19985  F: 0.2000 -> 0.1998
+=== 15. Echo theorem: information about R_x cannot grow without contact ===
+OK    MI(R_x;M_t) nonincreasing without contact                  MI: 0.797 0.571 0.414 0.302 0.221 0.162 0.119
+OK    K_proses = MI(V_t1;R_x|I_0) ~ 0 (bias-corrected)           theory= 0.00000  sim= 0.00000  raw plug-in 4.52e-05, permutation baseline 4.51e-05
+=== 16. Descent lemma ===
+OK    descent bound holds for 0 < eta < 2/beta                   quadratic loss, 20 step sizes x 50 steps
+
+TOTAL checks: 76, failures: 0

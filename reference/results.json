@@ -1,0 +1,610 @@
+[
+ {
+  "name": "eps_n = (1-(1-2eps)^n)/2",
+  "theory": 0.33615999999999996,
+  "sim": 0.336142,
+  "tol": 0.001,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "E[XY] = (1-2eps)^n for non-uniform input",
+  "theory": 0.3276800000000001,
+  "sim": 0.327716,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "heterogeneous steps: E[XY] = prod(1-2eps_i)",
+  "theory": 0.34473600000000004,
+  "sim": 0.343468,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "uniform input: MI = 1 - Hb(eps_n) bits",
+  "theory": 0.07890339904887567,
+  "sim": 0.07859397039146922,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "MI increasing in rho on [0,1]",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "checked on 201-point grid"
+ },
+ {
+  "name": "d_ef = log rho / log(1-2eps) recovers d",
+  "theory": 6.0,
+  "sim": 6.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "DPI MI(X;Z) <= MI(X;Y) for X->Y->Z",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "violations 0/2000"
+ },
+ {
+  "name": "reversed chain MI(Z;X) <= MI(Z;Y)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "violations 0/2000"
+ },
+ {
+  "name": "Gibbs MI >= 0",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "violations 0/2000"
+ },
+ {
+  "name": "marginal Pr[V=0] stays p_0",
+  "theory": 0.5,
+  "sim": 0.499982,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "P_ulang = kappa + (1-kappa) sum p^2",
+  "theory": 0.628,
+  "sim": 0.628216314108157,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "S_0(0) = (1-kappa)(1-p_0)",
+  "theory": 0.3,
+  "sim": 0.2999097967526831,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "S_0(1) = (1-kappa)(1-p_1)",
+  "theory": 0.42,
+  "sim": 0.4197553916534404,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "S_0(2) = (1-kappa)(1-p_2)",
+  "theory": 0.48,
+  "sim": 0.47946749154837726,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "mean S_0 = (1-kappa)(1-sum p^2)",
+  "theory": 0.372,
+  "sim": 0.37178368589184296,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "moment estimator of kappa",
+  "theory": 0.4,
+  "sim": 0.4003771138250169,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "n_ef = 1 + (n_V-1)(1-kappa) = E[# fresh renders]",
+  "theory": 6.3999999999999995,
+  "sim": 6.40026,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Var(p_hat_0) exact finite-n_V formula",
+  "theory": 0.052778360319999995,
+  "sim": 0.052773262975,
+  "tol": 0.0002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "variance-equivalent size <= n_ef",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "4.737 <= 6.400"
+ },
+ {
+  "name": "plug-in entropy bias is negative (iid)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "bias=-0.01735 (second-order approx -0.01667)"
+ },
+ {
+  "name": "bias ratio copying/iid ~ (1+k)/(1-k)",
+  "theory": 2.3333333333333335,
+  "sim": 2.2432266825848393,
+  "tol": 0.25,
+  "ok": true,
+  "note": "second-order approximation; finite-n deviation expected"
+ },
+ {
+  "name": "permutation test size <= alpha under iid",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "rejection rate 0.021 at alpha=0.05 (1000 datasets)"
+ },
+ {
+  "name": "E[delta_H] = 0 under the null (equal halves)",
+  "theory": 0.0,
+  "sim": -0.001537106624227788,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "0 <= H <= log K",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "5000 random distributions"
+ },
+ {
+  "name": "weighted Hamming triangle inequality",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "20000 random triples"
+ },
+ {
+  "name": "Rapuh = sum_k pi_k Rapuh^(k)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "2000 random attribute structures"
+ },
+ {
+  "name": "mixture accuracy stays within [min_j, max_j]",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "3000 random instances x 200 mixtures"
+ },
+ {
+  "name": "exponential, full recovery: c rho/(c+lam(1-c))",
+  "theory": 0.5000000000000001,
+  "sim": 0.5001678586,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "power law, full recovery: rho c Li_b(1-c)/(1-c)",
+  "theory": 0.39554202948597167,
+  "sim": 0.3956307504,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "exponential, partial (mu=0.5): c mu rho/(c mu+lam(1-c mu))",
+  "theory": 0.34042553191489366,
+  "sim": 0.3405263323,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "long gaps (c=0.001, mu=0.3): no underflow NaN",
+  "theory": 0.0015972846161525405,
+  "sim": 0.0015942633,
+  "tol": 0.0005,
+  "ok": true,
+  "note": "NaN count 0"
+ },
+ {
+  "name": "renewal-reward, J~U{1..9}: rho E[f(J)]/E[J]",
+  "theory": 0.4205134837269674,
+  "sim": 0.42060980642009593,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "power-law F_bar nondecreasing in c",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "99-point grid, b=0.7"
+ },
+ {
+  "name": "F_bar -> 0 as c -> 0 (b=0.3, slow decay)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "values 0.2553, 0.0655, 0.0165, 0.0041"
+ },
+ {
+  "name": "F_bar <= rho",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "grid"
+ },
+ {
+  "name": "regular >= random (geometric)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "regular 0.4451 vs random 0.3956"
+ },
+ {
+  "name": "regular >= random (uniform{1..9})",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "regular 0.4451 vs random 0.4204"
+ },
+ {
+  "name": "regular >= random (two-point{1,9})",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "regular 0.4451 vs random 0.3815"
+ },
+ {
+  "name": "regular >= random (1+Poisson(4))",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "regular 0.4451 vs random 0.4323"
+ },
+ {
+  "name": "Jensen on interpolated f for random nonincreasing phi",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "2000 random phi and gap laws"
+ },
+ {
+  "name": "log-odds update equals Bayes formula",
+  "theory": 0.3684210526315788,
+  "sim": 0.36842105263157887,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "probability-matching agent: Omega = 1",
+  "theory": 1.0,
+  "sim": 0.9996169053747764,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "with copying kappa=0.3: Omega_kappa = 1",
+  "theory": 1.0,
+  "sim": 0.9996264507334743,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "multi-answer Omega(0) = 1",
+  "theory": 1.0,
+  "sim": 0.9994298484764393,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "MAP agent without evidence: S_0 = 0",
+  "theory": 0.0,
+  "sim": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "r_hat = (n_benar+1)/(n_lapor+2), n_benar=0, n_lapor=6",
+  "theory": 0.125,
+  "sim": 0.12425599138819862,
+  "tol": 0.004,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "r_hat = (n_benar+1)/(n_lapor+2), n_benar=4, n_lapor=6",
+  "theory": 0.625,
+  "sim": 0.6251482013585705,
+  "tol": 0.004,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "r_hat = (n_benar+1)/(n_lapor+2), n_benar=6, n_lapor=6",
+  "theory": 0.875,
+  "sim": 0.8756462337061481,
+  "tol": 0.004,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "OLS slope -> gamma (gamma=0.6)",
+  "theory": 0.6,
+  "sim": 0.6023558021189768,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "intercept/(1-slope) -> m (gamma=0.6)",
+  "theory": 10.0,
+  "sim": 10.002797839625401,
+  "tol": 0.05,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "OLS slope -> gamma (gamma=-0.4)",
+  "theory": -0.4,
+  "sim": -0.4007768523161969,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "intercept/(1-slope) -> m (gamma=-0.4)",
+  "theory": 5.0,
+  "sim": 5.001111087530357,
+  "tol": 0.05,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "OLS slope -> gamma (gamma=0.9)",
+  "theory": 0.9,
+  "sim": 0.8999011900980805,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "intercept/(1-slope) -> m (gamma=0.9)",
+  "theory": -2.0,
+  "sim": -1.9977316557364868,
+  "tol": 0.05,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "E[Z_t]-z* = gamma^t (Z_0-m) + (m-z*)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "t = 1..12, 200000 chains"
+ },
+ {
+  "name": "sigma2_sim = Var_2 - Var_1 (non-Gaussian errors)",
+  "theory": 0.48999999999999994,
+  "sim": 0.49095916760712965,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "sigma2_ren = Var_3 - Var_2",
+  "theory": 0.25,
+  "sim": 0.24873657669531202,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "mu = 1 - slope",
+  "theory": 0.6,
+  "sim": 0.6000294577676047,
+  "tol": 0.005,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "rho = intercept / mu",
+  "theory": 0.85,
+  "sim": 0.8499515052381504,
+  "tol": 0.005,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "attenuated slope = true slope x reliability",
+  "theory": 0.28118387119470156,
+  "sim": 0.2808137506228963,
+  "tol": 0.005,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "corrected mu from test-retest reliability",
+  "theory": 0.6,
+  "sim": 0.599771341821155,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "corrected rho",
+  "theory": 0.85,
+  "sim": 0.8497999912574467,
+  "tol": 0.01,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "cancellation example: MI(V;R_x) = 0",
+  "theory": 0.0,
+  "sim": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "cancellation example: MI(V;R_x|I_0) = (1-Hb(0.1)) ln 2 nats",
+  "theory": 0.3680642071684971,
+  "sim": 0.3680642071684971,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "MI(V;R_x) <= MI(V;R_x|I_0) when R_x indep. I_0",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "violations 0/3000 (exact)"
+ },
+ {
+  "name": "within-subject: MI(V;R_x|P) = MI(V;R_x|I_0)",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "mismatches 0/1000 (exact)"
+ },
+ {
+  "name": "law of total variance: Var = between + within",
+  "theory": 2.520176057336707,
+  "sim": 2.5201760573367076,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "-S_0/(1-S_0) <= Psi <= 1",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "10000 random pairs"
+ },
+ {
+  "name": "three-way decision: no clash with max-defined bound",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "clashes 0/20000"
+ },
+ {
+  "name": "linear channels, independent non-Gaussian noise: product rule",
+  "theory": -0.5723033704451871,
+  "sim": -0.5729909427243474,
+  "tol": 0.003,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "binary symmetric cascade: product rule",
+  "theory": 0.47968021479,
+  "sim": 0.479595,
+  "tol": 0.002,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "render entropy falls during rehearsal",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "H: 0.971 -> 0.857 bits"
+ },
+ {
+  "name": "fidelity does not rise (martingale)",
+  "theory": 0.19999999999999993,
+  "sim": 0.19984755555555556,
+  "tol": 0.006,
+  "ok": true,
+  "note": "F: 0.2000 -> 0.1998"
+ },
+ {
+  "name": "MI(R_x;M_t) nonincreasing without contact",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "MI: 0.797 0.571 0.414 0.302 0.221 0.162 0.119"
+ },
+ {
+  "name": "K_proses = MI(V_t1;R_x|I_0) ~ 0 (bias-corrected)",
+  "theory": 0.0,
+  "sim": 3.4985557262001373e-08,
+  "tol": 0.0002,
+  "ok": true,
+  "note": "raw plug-in 4.52e-05, permutation baseline 4.51e-05"
+ },
+ {
+  "name": "descent bound holds for 0 < eta < 2/beta",
+  "theory": null,
+  "sim": null,
+  "tol": null,
+  "ok": true,
+  "note": "quadratic loss, 20 step sizes x 50 steps"
+ }
+]
