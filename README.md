@@ -1,4 +1,4 @@
-# Verification code for "Notes Toward Measuring How Well Imagination Fits Reality"
+# Verification code for "Measuring How Well Imagination Fits Reality"
 
 This repository contains the numerical checks reported in Appendix B of the manuscript
 *Notes Toward Measuring How Well Imagination Fits Reality* by Athaillah Farrel Inandra
@@ -16,6 +16,7 @@ random instances, so that algebraic slips would show up as mismatches.
 | `fid.c` | Fast C simulator for the long fidelity-balance runs, compiled automatically on first use |
 | `reference/verify_output.txt` | Output of the run used for the manuscript |
 | `reference/results.json` | The same results in machine-readable form |
+| `make_figs.py` | Regenerates Figures 1 to 4 of the paper (requires matplotlib and mpmath).
 
 ## Requirements
 
